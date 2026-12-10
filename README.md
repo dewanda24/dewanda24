@@ -1,9 +1,9 @@
 <div align="center">
 
-# Halo, saya `@dewanda24` 👋
+# Halo, saya Dewanda 👋
 
-**Full-Stack Web & EdTech Developer**  
-Membangun aplikasi web sekolah, sistem ujian berbasis komputer (CBT), aplikasi administrasi digital, dan aplikasi mobile Android.
+**Full-Stack Web & EdTech Developer • Photography & Videography Enthusiast**  
+Membangun aplikasi web sekolah, sistem ujian berbasis komputer (CBT), aplikasi administrasi digital, dan aplikasi mobile Android — sekaligus mengeksplorasi visual lewat lensa kamera.
 
 </div>
 
@@ -11,8 +11,9 @@ Membangun aplikasi web sekolah, sistem ujian berbasis komputer (CBT), aplikasi a
 
 ## Tentang Saya
 
-- Berfokus pada pengembangan ekosistem **teknologi pendidikan (EdTech)** dan aplikasi digital yang cepat, bersih, serta mudah digunakan oleh sekolah maupun UMKM.
-- Mengutamakan arsitektur modern dengan **Next.js (App Router)**, **TypeScript**, **Supabase**, dan **Tailwind CSS**, serta pengembangan aplikasi mobile menggunakan **Capacitor** & **Kotlin (Jetpack Compose)**.
+- 💻 Berfokus pada pengembangan ekosistem **teknologi pendidikan (EdTech)** dan aplikasi digital yang cepat, bersih, serta mudah digunakan oleh sekolah maupun UMKM.
+- 🛠️ Mengutamakan arsitektur modern dengan **Next.js (App Router)**, **TypeScript**, **Supabase**, dan **Tailwind CSS**, serta pengembangan aplikasi mobile menggunakan **Capacitor** & **Kotlin (Jetpack Compose)**.
+- 📷 Di luar *ngoding*, saya menikmati **Photography & Videography** — memadukan rasa estetika visual ke dalam desain antarmuka (*UI/UX*) yang rapi dan enak dilihat.
 
 ---
 
