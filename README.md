@@ -10,7 +10,7 @@
 
 ## Tentang Saya
 
-Halo! Saya **Dewanda** — seorang pembelajar dan pembangun produk digital yang berada di persimpangan antara **rekayasa perangkat lunak**, **teknologi pendidikan (EdTech)**, **otomasi berbasis AI**, dan **eksplorasi visual**.
+Halo! Saya **Dewanda** — senang ngulik dan membangun berbagai produk digital, mulai dari **aplikasi web & EdTech**, **eksperimen AI**, hingga **fotografi dan videografi**.
 
 - **Web, EdTech & UMKM:** Merancang aplikasi web dan *offline-first* PWA yang cepat, bersih, serta relevan untuk kebutuhan nyata — mulai dari platform ujian sekolah (CBT), persuratan digital, hingga kasir multi-cabang untuk UMKM.
 - **AI & Automation:** Bereksperimen membangun alat bantu *local-first* berbasis **AI & LLM lintas model**, **Python/FastAPI**, **Playwright**, dan **ekstensi browser (Manifest V3)** yang tetap mengutamakan privasi dan kontrol pengguna (*human-in-the-loop*).
