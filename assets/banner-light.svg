@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Dewanda — Full-Stack Web &amp; EdTech, AI &amp; Automation, Photography &amp; Videography">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFCFD"/>
+      <stop offset="55%" stop-color="#F7F8FA"/>
+      <stop offset="100%" stop-color="#F1F3F6"/>
+    </linearGradient>
+    <radialGradient id="lens-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#059669" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-light)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dot-grid-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#DDE2EA" stroke-width="1.5"/>
+
+  <!-- Subtle Glow Behind Lens Motif -->
+  <circle cx="1015" cy="166" r="126" fill="url(#lens-glow-light)"/>
+
+  <!-- Camera Viewfinder Corner Brackets -->
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none" stroke-linecap="square">
+    <!-- Top-Left -->
+    <path d="M 36 52 L 36 28 L 60 28"/>
+    <!-- Top-Right -->
+    <path d="M 1140 28 L 1164 28 L 1164 52"/>
+    <!-- Bottom-Left -->
+    <path d="M 36 268 L 36 292 L 60 292"/>
+    <!-- Bottom-Right -->
+    <path d="M 1140 292 L 1164 292 L 1164 268"/>
+  </g>
+
+  <!-- Subtle Viewfinder Edge Framing Ticks -->
+  <g stroke="#CBD5E1" stroke-width="1">
+    <line x1="600" y1="22" x2="600" y2="32"/>
+    <line x1="600" y1="288" x2="600" y2="298"/>
+    <line x1="30" y1="160" x2="40" y2="160"/>
+    <line x1="1160" y1="160" x2="1170" y2="160"/>
+  </g>
+
+  <!-- Top Editorial Metadata Strip -->
+  <circle cx="72" cy="51" r="3.8" fill="#059669"/>
+  <text x="86" y="55" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2">DEWANDA24 // EDITORIAL LOG</text>
+  <text x="1132" y="55" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">ISO 200  ·  f/1.8  ·  1/250s  ·  CODE &amp; FRAME</text>
+
+  <!-- Top Divider -->
+  <line x1="68" y1="73" x2="1132" y2="73" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left Editorial Typography -->
+  <text x="68" y="148" fill="#0F172A" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Halo, saya Dewanda.</text>
+  <rect x="68" y="164" width="52" height="3" rx="1.5" fill="#059669"/>
+
+  <text x="68" y="200" fill="#1E293B" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="500" letter-spacing="0.1">Full-Stack Web &amp; EdTech  ·  AI &amp; Automation  ·  Photography &amp; Videography</text>
+  <text x="68" y="229" fill="#475569" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="400">Merancang aplikasi web, alat otomasi AI, dan cerita visual dengan presisi &amp; rasa estetika.</text>
+
+  <!-- Right Minimalist Aperture / Lens + Code Reticle -->
+  <g transform="translate(1015, 166)">
+    <!-- Outer Housing Ring -->
+    <circle r="72" fill="none" stroke="#CBD5E1" stroke-width="1.25"/>
+    <!-- Dashed Focus Scale Ring -->
+    <circle r="60" fill="none" stroke="#94A3B8" stroke-width="1.25" stroke-dasharray="2.5 6.5"/>
+    <!-- Inner Optical Ring -->
+    <circle r="44" fill="#FFFFFF" fill-opacity="0.75" stroke="#CBD5E1" stroke-width="1.25"/>
+    <!-- Subtle Accent Arc -->
+    <path d="M 31.1 -31.1 A 44 44 0 0 1 44 0" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Minimal Aperture Blade Hints -->
+    <g stroke="#DCE3EC" stroke-width="1">
+      <line x1="-22" y1="-38" x2="22" y2="-38"/>
+      <line x1="22" y1="-38" x2="44" y2="0"/>
+      <line x1="44" y1="0" x2="22" y2="38"/>
+      <line x1="22" y1="38" x2="-22" y2="38"/>
+      <line x1="-22" y1="38" x2="-44" y2="0"/>
+      <line x1="-44" y1="0" x2="-22" y2="-38"/>
+    </g>
+
+    <!-- Focus Crosshairs -->
+    <g stroke="#94A3B8" stroke-width="1.25">
+      <line x1="0" y1="-84" x2="0" y2="-75"/>
+      <line x1="0" y1="75" x2="0" y2="84"/>
+      <line x1="-84" y1="0" x2="-75" y2="0"/>
+      <line x1="75" y1="0" x2="84" y2="0"/>
+    </g>
+
+    <!-- Center Code Emblem -->
+    <text x="0" y="6" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="1">&lt;<tspan fill="#059669">/</tspan>&gt;</text>
+  </g>
+
+  <!-- Bottom Divider & Footer Bar -->
+  <line x1="68" y1="255" x2="1132" y2="255" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="68" y="278" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">NEXT.JS  ·  TYPESCRIPT  ·  PYTHON  ·  GEMINI AI  ·  SUPABASE</text>
+  <text x="1132" y="278" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">AF-S  [ 35mm · IDN ]</text>
+</svg>
