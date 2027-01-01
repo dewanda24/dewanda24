@@ -13,14 +13,14 @@
 Halo! Saya **Dewanda** — seorang pembelajar dan pembangun produk digital yang berada di persimpangan antara **rekayasa perangkat lunak**, **teknologi pendidikan (EdTech)**, **otomasi berbasis AI**, dan **eksplorasi visual**.
 
 - **Web, EdTech & UMKM:** Merancang aplikasi web dan *offline-first* PWA yang cepat, bersih, serta relevan untuk kebutuhan nyata — mulai dari platform ujian sekolah (CBT), persuratan digital, hingga kasir multi-cabang untuk UMKM.
-- **AI & Automation:** Bereksperimen membangun alat bantu *local-first* dengan **Google Gemini**, **Python/FastAPI**, **Playwright**, dan **ekstensi browser (Manifest V3)** yang tetap mengutamakan privasi dan kontrol pengguna (*human-in-the-loop*).
+- **AI & Automation:** Bereksperimen membangun alat bantu *local-first* berbasis **AI & LLM lintas model**, **Python/FastAPI**, **Playwright**, dan **ekstensi browser (Manifest V3)** yang tetap mengutamakan privasi dan kontrol pengguna (*human-in-the-loop*).
 - **Di Balik Lensa:** Di luar menulis kode, saya mendalami **Photography & Videography** — membawa kepekaan komposisi, pencahayaan, dan *storytelling* ke dalam desain antarmuka (*UI/UX*) yang rapi dan enak dipandang.
 
 ---
 
 ## Sedang Dieksplorasi
 
-- **Local-First AI & Agentic Workflows** — merancang otomasi kerja harian dan asisten belajar yang aman berjalan di perangkat lokal.
+- **Local-First AI & Agentic Workflows** — merancang otomasi kerja harian dan asisten belajar berbasis multi-model AI/LLM yang aman berjalan di perangkat lokal.
 - **Offline-First PWA & Integrasi Pembayaran** — sinkronisasi data tangguh (*IndexedDB/Dexie*, *Service Worker*) serta transaksi digital real-time (QRIS Dinamis).
 - **Ekosistem Alat Bantu Pendidikan** — menjembatani proses mengajar, pengelolaan LMS, dan pembelajaran interaktif yang ramah bagi guru maupun siswa.
 
@@ -43,7 +43,8 @@ Halo! Saya **Dewanda** — seorang pembelajar dan pembangun produk digital yang 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![AI / LLM](https://img.shields.io/badge/AI_%2F_LLM-111827?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-059669?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
@@ -63,9 +64,9 @@ Halo! Saya **Dewanda** — seorang pembelajar dan pembangun produk digital yang 
 
 | Proyek | Deskripsi | Stack | Demo |
 | :--- | :--- | :--- | :---: |
-| [**Job Copilot Automation**](https://github.com/dewanda24/Job-Copilot-Automation) | Aplikasi lokal untuk *scraping* lowongan multi-portal, pencocokan CV hybrid dengan Gemini AI, *Review Queue* Gmail SMTP, *auto-fill* Google Form, & Kanban tracker. | Python, FastAPI, Playwright, Gemini AI, React | Local App |
+| [**Job Copilot Automation**](https://github.com/dewanda24/Job-Copilot-Automation) | Aplikasi lokal untuk *scraping* lowongan multi-portal, pencocokan CV hybrid berbasis AI, *Review Queue* Gmail SMTP, *auto-fill* Google Form, & Kanban tracker. | Python, FastAPI, Playwright, AI/LLM, React | Local App |
 | [**Personal Job Copilot**](https://github.com/dewanda24/personal-job-copilot) | Suite otomasi lamaran kerja *local-first*: Autopilot Job Finder, ATS CV Generator, email terjadwal, & ekstensi browser Manifest V3. | TypeScript, Node.js, React, Chrome MV3 | [Live](https://personal-job-copilot-two.vercel.app) |
-| [**Peta Tugas LMS**](https://github.com/dewanda24/Peta-Tugas-LMS) | Ekstensi Chrome/Edge pendamping peserta PPG & diklat untuk memetakan materi ↔ tugas LMS Ruang GTK serta menyusun draf berbantuan Gemini AI secara lokal. | TypeScript, React 19, Chrome MV3, Gemini AI | Extension |
+| [**Peta Tugas LMS**](https://github.com/dewanda24/Peta-Tugas-LMS) | Ekstensi Chrome/Edge pendamping peserta PPG & diklat untuk memetakan materi ↔ tugas LMS Ruang GTK serta menyusun draf berbantuan AI secara lokal. | TypeScript, React 19, Chrome MV3, AI/LLM | Extension |
 
 ### EdTech & Pendidikan
 

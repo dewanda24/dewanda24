@@ -93,6 +93,6 @@
 
   <!-- Bottom Divider & Footer Bar -->
   <line x1="68" y1="255" x2="1132" y2="255" stroke="#222934" stroke-width="1"/>
-  <text x="68" y="278" fill="#7D8A9C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">NEXT.JS  ·  TYPESCRIPT  ·  PYTHON  ·  GEMINI AI  ·  SUPABASE</text>
+  <text x="68" y="278" fill="#7D8A9C" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">NEXT.JS  ·  TYPESCRIPT  ·  PYTHON  ·  AI &amp; LLM  ·  SUPABASE</text>
   <text x="1132" y="278" text-anchor="end" fill="#6F7C8E" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">AF-S  [ 35mm · IDN ]</text>
 </svg>
