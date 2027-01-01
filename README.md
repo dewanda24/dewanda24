@@ -21,6 +21,7 @@ Halo! Saya **Dewanda** — seorang pembelajar dan pembangun produk digital yang 
 ## Sedang Dieksplorasi
 
 - **Local-First AI & Agentic Workflows** — merancang otomasi kerja harian dan asisten belajar berbasis multi-model AI/LLM yang aman berjalan di perangkat lokal.
+- **Game, Animasi & Musik Berbasis AI** — bereksperimen menciptakan game interaktif, animasi visual, serta komposisi musik dengan memanfaatkan berbagai alat dan model AI kreatif.
 - **Offline-First PWA & Integrasi Pembayaran** — sinkronisasi data tangguh (*IndexedDB/Dexie*, *Service Worker*) serta transaksi digital real-time (QRIS Dinamis).
 - **Ekosistem Alat Bantu Pendidikan** — menjembatani proses mengajar, pengelolaan LMS, dan pembelajaran interaktif yang ramah bagi guru maupun siswa.
 
